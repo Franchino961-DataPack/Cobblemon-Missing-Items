@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:archaeology",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mega_showdown:sparkling_stone_light",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mega_showdown:sparkling_stone_dark",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mega_showdown:zygarde_core",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mega_showdown:dormant_crystal",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "functions": []
+}
