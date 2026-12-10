@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EWE",
+    "WPW",
+    "CKC"
+  ],
+  "key": {
+    "E": {
+      "item": "minecraft:emerald"
+    },
+    "W": {
+      "item": "cobblemon:water_gem"
+    },
+    "P": {
+      "item": "minecraft:carved_pumpkin"
+    },
+    "C": {
+      "item": "minecraft:prismarine_crystals"
+    },
+    "K": {
+      "item": "minecraft:heart_of_the_sea"
+    }
+  },
+  "result": {
+    "id": "mega_showdown:wellspring_mask",
+    "count": 1
+  }
+}
