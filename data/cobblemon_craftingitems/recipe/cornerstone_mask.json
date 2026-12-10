@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ERE",
+    "RPR",
+    "SRS"
+  ],
+  "key": {
+    "E": {
+      "item": "minecraft:emerald"
+    },
+    "R": {
+      "item": "cobblemon:rock_gem"
+    },
+    "P": {
+      "item": "minecraft:carved_pumpkin"
+    },
+    "S": {
+      "item": "minecraft:dripstone_block"
+    }
+  },
+  "result": {
+    "id": "mega_showdown:cornerstone_mask",
+    "count": 1
+  }
+}
