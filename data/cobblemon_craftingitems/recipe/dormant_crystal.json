@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ATA",
+    "NDN",
+    "ATA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:amethyst_block"
+    },
+    "T": {
+      "item": "minecraft:prismarine_shard"
+    },
+    "N": {
+      "item": "cobblemon:normal_gem"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "mega_showdown:dormant_crystal",
+    "count": 1
+  }
+}
