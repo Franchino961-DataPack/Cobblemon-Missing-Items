@@ -142,3 +142,13 @@ neoforge-out/
 *.sqlite3
 *.db
 *.mdb
+
+# Documentation / media / assets
+
+Docs/*
+!README.*.md
+!CHANGELOG.*.md
+!assets/
+!Item_Acquistion.*.md
+!Item_Acquisition.*.md
+!CurseForge_Description.*.md
