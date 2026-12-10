@@ -1,0 +1,6 @@
+{
+  "values": [
+    "cobblemon_craftingitems:load",
+    "cobblemon_structureloot:load"
+  ]
+}
